@@ -1,5 +1,8 @@
-build/
-out/
-*.user
+﻿build/
 .vs/
-CMakeUserPresets.json
+out/
+*.log
+*.db
+*.exe
+*.dll
+*.obj
