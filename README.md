@@ -1,4 +1,4 @@
-Here is the complete, page-by-page populated Markdown file corresponding exactly to your institutional **Reverse Engineering Project Workbook (23SCP501)** from **Dr. Mahalingam College of Engineering and Technology, Pollachi (Department of CSE - Cyber Security)**.
+
 
 It includes:
 1. Complete institutional metadata, mappings, and review records.
@@ -9,22 +9,15 @@ It includes:
 ---
 
 ```markdown
-# Dr. Mahalingam College of Engineering and Technology, Pollachi
-## Department of CSE (CYBER SECURITY)
 
-### Fifth Semester
+
 ### Reverse Engineering Project Workbook
 
-* **Course Code & Name:** 23SCP501 - Reverse Engineering Project
+* **Course Name:** Reverse Engineering Project
 * **Academic Year:** 2026 – 2027 (ODD)
 * **Batch Number:** Batch 07
-* **Guide:** [Guide Name / Faculty Supervisor]
 * **Domain:** Cyber Security / Binary Reverse Engineering & Kernel Security
 * **Title:** Static Attack Surface Analysis and Taint Vulnerability Detection in Windows Kernel Drivers (DASA v2)
-
-| Sl. No. | Roll No. | Class/Section | Name of the Student | Signature |
-|:---:|:---:|:---:|:---:|:---:|
-| 1. | [Your Roll No.] | III CSE (Cyber Security) | [Your Name] | ____________ |
 
 ---
 
